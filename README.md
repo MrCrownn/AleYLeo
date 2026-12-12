@@ -2,8 +2,7 @@
 
 Sistema compuesto por un **backend de microservicios** (Spring Boot) y una **aplicación Android nativa** (Kotlin + Jetpack Compose) para la gestión de catálogo, pedidos y usuarios de **Ale y Leo SpA**.
 
-**Asignatura:** DSY1105 — Aplicaciones Móviles · Duoc UC (SEC008V)
-**Integrantes:** Alejandra Corona Garin · Leonardo Corona Garin
+
 
 ---
 
