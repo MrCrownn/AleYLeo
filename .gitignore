@@ -1,0 +1,30 @@
+
+*.mp4
+*.pdf
+*.pptx
+
+
+# Android
+**/build/
+**/.gradle/
+**/.kotlin/
+**/.idea/
+**/local.properties
+**/*.iml
+**/captures/
+**/.cxx/
+
+# Backend
+**/target/
+
+# Llaves y APK (el APK va como Release de GitHub)
+*.jks
+*.keystore
+**/release/*.apk
+
+# Sistema
+Thumbs.db
+.DS_Store
+*.log
+# VS Code
+**/.vscode/

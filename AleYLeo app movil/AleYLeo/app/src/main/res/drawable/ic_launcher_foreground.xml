@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Cuerpo de la vasija -->
+    <path
+        android:fillColor="#1AFFF6EA"
+        android:pathData="M40,44 C31,52 31,69 41,74 C47,77 61,77 67,74 C77,69 77,52 68,44 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M40,44 C31,52 31,69 41,74 C47,77 61,77 67,74 C77,69 77,52 68,44 Z"
+        android:strokeColor="#FFF6EA"
+        android:strokeWidth="3.6"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round" />
+
+    <!-- Cuello y boca -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M45,44 L45,37"
+        android:strokeColor="#FFF6EA"
+        android:strokeWidth="3.4"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M63,44 L63,37"
+        android:strokeColor="#FFF6EA"
+        android:strokeWidth="3.4"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M42,35.5 L66,35.5"
+        android:strokeColor="#FFF6EA"
+        android:strokeWidth="3.8"
+        android:strokeLineCap="round" />
+
+    <!-- Guarda de ondas -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M43,56 C45.5,52.5 48.5,52.5 51,56 C53.5,59.5 56.5,59.5 59,56 C61.5,52.5 64.5,52.5 67,56"
+        android:strokeColor="#E6FFF6EA"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M43,64 C45.5,60.5 48.5,60.5 51,64 C53.5,67.5 56.5,67.5 59,64 C61.5,60.5 64.5,60.5 67,64"
+        android:strokeColor="#CFFFF6EA"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>
