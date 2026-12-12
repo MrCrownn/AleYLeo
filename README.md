@@ -182,7 +182,42 @@ El archivo `local.properties` no se incluye en el repositorio: Android Studio lo
 
 ---
 
+## Configuración y credenciales
+
+Los datos de conexión a MySQL y la clave `jwt.secret` están definidos directamente en los `application.properties` de cada microservicio porque el proyecto está pensado para un entorno **académico local**.
+
+Para un entorno real se recomienda moverlos a **variables de entorno**. Spring Boot las resuelve con la sintaxis `${VARIABLE:valor_por_defecto}`:
+
+| Variable | Uso | Servicios |
+|---|---|---|
+| `DB_URL` | URL JDBC de MySQL | ms-auth, ms-catalogo, ms-pedidos, ms-auditoria |
+| `DB_USERNAME` | Usuario de MySQL | ms-auth, ms-catalogo, ms-pedidos, ms-auditoria |
+| `DB_PASSWORD` | Contraseña de MySQL | ms-auth, ms-catalogo, ms-pedidos, ms-auditoria |
+| `JWT_SECRET` | Clave de firma de los tokens | ms-auth, api-gateway |
+
+Ejemplo de cómo quedaría un `application.properties` usando variables:
+
+```properties
+spring.datasource.url=${DB_URL:jdbc:mysql://localhost:3308/AleYLeo_auth_db?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=America/Santiago&allowPublicKeyRetrieval=true}
+spring.datasource.username=${DB_USERNAME:root}
+spring.datasource.password=${DB_PASSWORD:}
+jwt.secret=${JWT_SECRET:clave-de-desarrollo}
+```
+
+Y para ejecutar con variables en PowerShell:
+
+```powershell
+$env:DB_USERNAME = "root"
+$env:DB_PASSWORD = "mi-clave"
+$env:JWT_SECRET  = "una-clave-larga-y-aleatoria"
+
+cd "AleYLeo back\AleYLeo\ms-auth"
+.\mvnw.cmd spring-boot:run
+```
+
+> Importante: `JWT_SECRET` debe tener el **mismo valor** en `ms-auth` y `api-gateway`; si no coinciden, los tokens emitidos serán rechazados.
+
 ## Notas
 
-- Los datos de conexión a MySQL y la clave `jwt.secret` están definidos en los `application.properties` de cada microservicio y corresponden a un entorno de **desarrollo académico**; en producción deben moverse a variables de entorno.
 - El APK incluido apunta al backend en `10.0.2.2:8090`, por lo que está pensado para ejecutarse junto al backend local en un emulador.
+- El archivo `local.properties` de Android no se versiona; Android Studio lo genera al abrir el proyecto.
