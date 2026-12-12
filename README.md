@@ -177,8 +177,8 @@ El archivo `local.properties` no se incluye en el repositorio: Android Studio lo
 ## Entregables
 
 - **APK firmado:** `AleYLeo app movil/release/AleYLeo-release.apk` (también adjunto en [Releases](https://github.com/MrCrownn/AleYLeo/releases)).
-- **Video de presentación:** _(agregar enlace)_
-- **Presentación:** _(agregar enlace si corresponde)_
+- **Código fuente app móvil**
+- **Código fuente backend Springboot**
 
 ---
 
